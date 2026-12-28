@@ -1,0 +1,13 @@
+services:
+  editorial-week:
+    image: petersburg-culture-backend:latest
+    command: ["python", "-m", "app.editorial_week"]
+    env_file: .env
+    environment:
+      LOCAL_TEST_EDITOR_TOKEN: ""
+    restart: unless-stopped
+    init: true
+    mem_limit: 750m
+    depends_on:
+      backend:
+        condition: service_healthy

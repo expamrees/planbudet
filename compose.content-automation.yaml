@@ -1,0 +1,13 @@
+services:
+  content-automation:
+    image: petersburg-culture-backend:latest
+    command: ["python", "-m", "app.content_auto"]
+    env_file: .env
+    environment:
+      LOCAL_TEST_EDITOR_TOKEN: ""
+    restart: unless-stopped
+    init: true
+    mem_limit: 900m
+    depends_on:
+      backend:
+        condition: service_healthy

@@ -1,0 +1,1372 @@
+[
+  {
+    "slug": "new-holland",
+    "name": "Новая Голландия",
+    "submitted_url": "https://www.newhollandsp.ru/events/all-events/",
+    "fetch_url": "https://www.newhollandsp.ru/events/all-events/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "unavailable",
+    "notes": "Таймаут веб-проверки; причина не установлена."
+  },
+  {
+    "slug": "sevcable",
+    "name": "Севкабель Порт",
+    "submitted_url": "https://sevcableport.ru/afisha/",
+    "fetch_url": "https://sevcableport.ru/afisha/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "unavailable",
+    "notes": "Таймаут веб-проверки; причина не установлена."
+  },
+  {
+    "slug": "brusnitsyn",
+    "name": "Брусницын",
+    "submitted_url": "https://brusnitsyn.spb.ru/afisha",
+    "fetch_url": "https://brusnitsyn.spb.ru/afisha",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "unavailable",
+    "notes": "Инструмент не смог открыть страницу."
+  },
+  {
+    "slug": "third-place",
+    "name": "Третье место",
+    "submitted_url": "https://third.place/#events",
+    "fetch_url": "https://third.place/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Читается раздел событий; fragment сохраняется как указатель секции."
+  },
+  {
+    "slug": "levashovsky",
+    "name": "Левашовский хлебозавод",
+    "submitted_url": "https://levashovsky.ru/afisha",
+    "fetch_url": "https://levashovsky.ru/afisha",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Карточки могут вести на внешние сайты; они не добавлены в allowlist."
+  },
+  {
+    "slug": "artmuza",
+    "name": "АРТМУЗА",
+    "submitted_url": "https://artmuza.spb.ru/events/segodnya/",
+    "fetch_url": "https://artmuza.spb.ru/events/segodnya/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Общие условия входа в музей не переносить автоматически на каждое событие."
+  },
+  {
+    "slug": "tboil",
+    "name": "Точка кипения — Санкт-Петербург",
+    "submitted_url": "https://tboil.spb.ru/events/actual/",
+    "fetch_url": "https://tboil.spb.ru/events/actual/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "unavailable",
+    "notes": "Официальная организация подтверждена контактами и наименованием в HTML афиши; доступ из Docker проверен 2026-11-04. Разрешение владельца перед выпуском ещё не получено."
+  },
+  {
+    "slug": "planetarium-one",
+    "name": "Планетарий 1",
+    "submitted_url": "https://planetarium.one/#rec1552569831",
+    "fetch_url": "https://planetarium.one/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Регулярное расписание без даты не является подтверждённым сеансом на конкретную дату."
+  },
+  {
+    "slug": "dom-radio",
+    "name": "Дом Радио",
+    "submitted_url": "https://dom.radio/#events",
+    "fetch_url": "https://dom.radio/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Есть внешние билетные ссылки; проверять первоисточник каждого факта."
+  },
+  {
+    "slug": "alexandrinsky",
+    "name": "Александринский театр",
+    "submitted_url": "https://alexandrinsky.ru/afisha-i-bilety/",
+    "fetch_url": "https://alexandrinsky.ru/afisha-i-bilety/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Различать спектакль и каждый сеанс; учитывать отмены и переносы."
+  },
+  {
+    "slug": "moscow-manege",
+    "name": "Московский Манеж",
+    "submitted_url": "https://moscowmanege.ru/ru/meropriyatiya/",
+    "fetch_url": "https://moscowmanege.ru/ru/meropriyatiya/",
+    "kind": "primary_candidate",
+    "scope": "excluded",
+    "access_status": "readable",
+    "notes": "На странице указан адрес в Москве. Исключён из петербургского сбора."
+  },
+  {
+    "slug": "manege-vk",
+    "name": "Манеж Петербург — VK (требует проверки официальности)",
+    "submitted_url": "https://vk.ru/manegepetersburg",
+    "fetch_url": "https://vk.ru/manegepetersburg",
+    "kind": "social",
+    "scope": "spb_candidate",
+    "access_status": "unavailable",
+    "notes": "Веб-проверка не удалась; до разрешённого доступа или официального API сбор выключен."
+  },
+  {
+    "slug": "rosphoto",
+    "name": "РОСФОТО",
+    "submitted_url": "https://rosphoto.org/posetitelyam/events/7/",
+    "fetch_url": "https://rosphoto.org/posetitelyam/events/7/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Фильтр списка не гарантирует полноту будущих событий."
+  },
+  {
+    "slug": "erarta",
+    "name": "Эрарта",
+    "submitted_url": "https://www.erarta.com/ru/calendar/",
+    "fetch_url": "https://www.erarta.com/ru/calendar/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Не смешивать общие музейные билеты и цены отдельных мероприятий."
+  },
+  {
+    "slug": "pl-spb",
+    "name": "Библиотека Маяковского",
+    "submitted_url": "https://pl.spb.ru/events/",
+    "fetch_url": "https://pl.spb.ru/events/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "unavailable",
+    "notes": "Официальная организация подтверждена контактами и наименованием в HTML афиши; доступ из Docker проверен 2026-11-04. Разрешение владельца перед выпуском ещё не получено."
+  },
+  {
+    "slug": "faberge",
+    "name": "Музей Фаберже",
+    "submitted_url": "https://fabergemuseum.ru/sobyitiya/",
+    "fetch_url": "https://fabergemuseum.ru/sobyitiya/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "unavailable",
+    "notes": "Инструмент вернул cache miss; недоступность сайта этим не доказана."
+  },
+  {
+    "slug": "vokzal1853",
+    "name": "Вокзал 1853",
+    "submitted_url": "https://vokzal1853.ru/events/events/",
+    "fetch_url": "https://vokzal1853.ru/events/events/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Список прочитан; детали событий ещё не проверены."
+  },
+  {
+    "slug": "botsad",
+    "name": "Ботанический сад",
+    "submitted_url": "https://botsad-spb.com/ru/meropriyatiya/",
+    "fetch_url": "https://botsad-spb.com/ru/meropriyatiya/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Описание типов программ не подменяет датированную афишу."
+  },
+  {
+    "slug": "kunstkamera",
+    "name": "Кунсткамера — экскурсии и программы",
+    "submitted_url": "https://www.kunstkamera.ru/museum/guide/",
+    "fetch_url": "https://www.kunstkamera.ru/events-calendar/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальный календарь: пустые дни не становятся событиями. Новая разметка анонсов требует проверки.",
+    "reviewed_fetch_reason": "2026-11-05: официальный календарь найден по ссылке на главной странице; каталог экскурсий не содержит дат сеансов."
+  },
+  {
+    "slug": "akhmatova",
+    "name": "Музей Анны Ахматовой",
+    "submitted_url": "https://www.akhmatova.spb.ru/afisha",
+    "fetch_url": "https://www.akhmatova.spb.ru/afisha",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Проверять площадку по карточке события."
+  },
+  {
+    "slug": "rusmuseum",
+    "name": "Русский музей",
+    "submitted_url": "https://rusmuseum.ru/exhibitions/",
+    "fetch_url": "https://rusmuseum.ru/exhibitions/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Период выставки хранить как диапазон дат; не создавать ежедневные сеансы автоматически."
+  },
+  {
+    "slug": "spdm",
+    "name": "Санкт-Петербургский Дом музыки",
+    "submitted_url": "https://www.spdm.ru/cfk",
+    "fetch_url": "https://www.spdm.ru/cfk",
+    "kind": "primary_candidate",
+    "scope": "mixed",
+    "access_status": "readable",
+    "notes": "На странице есть концерты в разных городах. Нужен фильтр по подтверждённому месту каждого сеанса."
+  },
+  {
+    "slug": "theatremuseum",
+    "name": "Музей театрального и музыкального искусства",
+    "submitted_url": "https://theatremuseum.ru/event",
+    "fetch_url": "https://theatremuseum.ru/event",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "unavailable",
+    "notes": "Таймаут веб-проверки; причина не установлена."
+  },
+  {
+    "slug": "nlr",
+    "name": "Российская национальная библиотека",
+    "submitted_url": "https://nlr.ru/nlr_visit/RA593/afisha-rnb",
+    "fetch_url": "https://nlr.ru/nlr_visit/RA593/afisha-rnb",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "unavailable",
+    "notes": "Таймаут веб-проверки; причина не установлена."
+  },
+  {
+    "slug": "expoforum",
+    "name": "Экспофорум",
+    "submitted_url": "https://www.expoforum.ru/calendar/",
+    "fetch_url": "https://www.expoforum.ru/calendar/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "captcha",
+    "notes": "Веб-инструмент получил CAPTCHA. Не обходить; нужен разрешённый канал данных."
+  },
+  {
+    "slug": "spbmuseum-external",
+    "name": "Музей истории Санкт-Петербурга",
+    "submitted_url": "https://www.spbmuseum.ru/exhibits_and_exhibitions/exhibitions_aboard/",
+    "fetch_url": "https://spbmuseum.ru/exhibits_and_exhibitions/temporary_exhibitions/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Канонический домен без www; выставки и мероприятия только проверенных петербургских филиалов. Орешек и внешние выставки исключены.",
+    "reviewed_fetch_reason": "2026-11-05: проверен 301 с www на канонический домен; петербургские филиалы отбираются в актуальных выставках и мероприятиях вместо внешних выставок."
+  },
+  {
+    "slug": "ethno-exhibitions",
+    "name": "Этнографический музей — выставки",
+    "submitted_url": "https://ethnomuseum.ru/events1/exhibitions/current/",
+    "fetch_url": "https://ethnomuseum.ru/events1/exhibitions/current/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Различать выставку и отдельные экскурсии по ней."
+  },
+  {
+    "slug": "ethno-excursions",
+    "name": "Этнографический музей — экскурсии",
+    "submitted_url": "https://ethnomuseum.ru/events1/excursion/regular/",
+    "fetch_url": "https://ethnomuseum.ru/events1/excursion/regular/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "В HTML видна загрузка каталога; способ разрешённого чтения проверить на этапе 3."
+  },
+  {
+    "slug": "ethno-lectures",
+    "name": "Этнографический музей — лекторий",
+    "submitted_url": "https://ethnomuseum.ru/events1/lecture_hall/",
+    "fetch_url": "https://ethnomuseum.ru/events1/lecture_hall/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Есть дополнительные условия входного билета; не терять состав цены."
+  },
+  {
+    "slug": "sobaka-reference",
+    "name": "Sobaka.ru — обзор лекториев",
+    "submitted_url": "https://www.sobaka.ru/entertainment/art/212205",
+    "fetch_url": "https://www.sobaka.ru/entertainment/art/212205",
+    "kind": "secondary",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Вторичный редакционный материал; только поиск первоисточников, не публикация фактов событий."
+  },
+  {
+    "slug": "vsmysle",
+    "name": "ВСмысле",
+    "submitted_url": "https://vsmysle.spb.ru/",
+    "fetch_url": "https://vsmysle.spb.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Есть афиша и петербургские контакты; конкретные карточки требуют проверки."
+  },
+  {
+    "slug": "raverscon",
+    "name": "Ravers Con — Санкт-Петербург",
+    "submitted_url": "https://raverscon.ru/spb",
+    "fetch_url": "https://raverscon.ru/spb",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальный лендинг одного фестиваля в Петербурге; расписание ночи из FAQ, не создавать отдельные события по артистам. Билетные виджеты не запрашиваются."
+  },
+  {
+    "slug": "lomr",
+    "name": "Ломаные Ритмы",
+    "submitted_url": "https://lomr.ru/",
+    "fetch_url": "https://lomr.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная афиша организатора; включать только карточки с явными СПБ и адресом Санкт-Петербург. Московские анонсы исключены. Билетные виджеты не запрашиваются."
+  },
+  {
+    "slug": "k30",
+    "name": "К-30",
+    "submitted_url": "https://k-30.com/",
+    "fetch_url": "https://k-30.com/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Афиша официальной площадки: только popup-блоки, на которые ведёт текущий список; не публиковать неиспользуемые шаблоны."
+  },
+  {
+    "slug": "kontrkult",
+    "name": "Контркульт",
+    "submitted_url": "https://app.kontrkult.pro/",
+    "fetch_url": "https://app.kontrkult.pro/",
+    "kind": "primary_candidate",
+    "scope": "mixed",
+    "access_status": "pending",
+    "notes": "2026-11-05: /robots.txt вернул HTTP 200 text/html с оболочкой приложения вместо правил. Сбор выключен: нужен проверяемый доступ к публичной афише/официальному feed, без обхода ограничений."
+  },
+  {
+    "slug": "lastochka",
+    "name": "Ласточка",
+    "submitted_url": "https://lastochka.live/",
+    "fetch_url": "https://lastochka.live/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная афиша клуба, Санкт-Петербург, Транспортный переулок 10А. Разные строки и сеансы не объединять; явные 2027 и следующие годы сохранять."
+  },
+  {
+    "slug": "griboedov",
+    "name": "Клуб Грибоедов",
+    "submitted_url": "http://www.griboedovclub.ru/",
+    "fetch_url": "https://www.griboedovclub.ru/",
+    "reviewed_fetch_reason": "2026-11-05: для сбора разрешён только HTTPS без отключения TLS; HTTPS и присланный HTTP адрес дали ConnectTimeout, источник выключен.",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "unavailable",
+    "notes": "2026-11-05: ConnectTimeout при чтении robots.txt через HTTPS и исходный HTTP. Причина недоступности не установлена, афиша не получена."
+  },
+  {
+    "slug": "stage-standup",
+    "name": "Stage StandUp Club",
+    "submitted_url": "https://stagestandup.ru/",
+    "fetch_url": "https://stagestandup.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Официальная афиша и встроенный публичный виджет Ticketscloud. Название, дата, московское время и обложка проверяются по данным связанного сеанса. Статус продажи не исключает событие при наличии расписания. Автосбор требует проверки доступа к виджету."
+  },
+  {
+    "slug": "standup-griboedova",
+    "name": "Стендап-клуб на Грибоедова",
+    "submitted_url": "https://standupspb.ru/stendap-klub-na-griboedova",
+    "fetch_url": "https://standupspb.ru/stendap-klub-na-griboedova",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальное расписание клуба. Один концерт на одну ссылку /concert-."
+  },
+  {
+    "slug": "standup-belinskogo",
+    "name": "Стендап клуб на Белинского",
+    "submitted_url": "https://standupspb.ru/stendap-klub-na-belinskogo",
+    "fetch_url": "https://standupspb.ru/stendap-klub-na-belinskogo",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальное расписание клуба. Один концерт на одну ссылку /concert-."
+  },
+  {
+    "slug": "gaga",
+    "name": "Playloft GaGa",
+    "submitted_url": "https://playloftgaga.ru/events/",
+    "fetch_url": "https://playloftgaga.ru/events/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Публичная афиша обнаружена, но robots.txt перенаправляет на страницу «О нас» на обоих доменах."
+  },
+  {
+    "slug": "jelmino",
+    "name": "Джельмино",
+    "submitted_url": "https://master-klass.spb.ru/raspisanie",
+    "fetch_url": "https://master-klass.spb.ru/raspisanie",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальный календарь разовых кулинарных мастер-классов на ближайшие 14 дней."
+  },
+  {
+    "slug": "elagin",
+    "name": "Елагин остров",
+    "submitted_url": "https://elaginpark.org/events/",
+    "fetch_url": "https://elaginpark.org/events/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Сбор выключен: основной сайт не прошёл проверку кодировки, у муниципального календаря просрочен TLS-сертификат."
+  },
+  {
+    "slug": "ska-arena",
+    "name": "СКА Арена",
+    "submitted_url": "https://skaarena.ru/afisha/",
+    "fetch_url": "https://skaarena.ru/afisha/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная афиша. Импортируются только спортивные события с указанным началом."
+  },
+  {
+    "slug": "yubileyny",
+    "name": "СК «Юбилейный»",
+    "submitted_url": "https://www.yubi.ru/afisha/",
+    "fetch_url": "https://www.yubi.ru/afisha/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная афиша. Дата из заголовка дня привязывается к конкретному сеансу."
+  },
+  {
+    "slug": "sportdrive",
+    "name": "SportDrive",
+    "submitted_url": "https://sportdrivecompany.ru/zabegi",
+    "fetch_url": "https://sportdrivecompany.ru/zabegi",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальные карточки забегов Санкт-Петербурга. Время берётся только при наличии на подтверждённой странице."
+  },
+  {
+    "slug": "circus-fontanka",
+    "name": "Цирк Чинизелли",
+    "submitted_url": "https://circus.spb.ru/ostrov",
+    "fetch_url": "https://circus.spb.ru/ostrov",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Официальная программа есть, проверяемое расписание отдельных сеансов в открытой разметке не найдено."
+  },
+  {
+    "slug": "circus-avtovo",
+    "name": "Цирк в Автово",
+    "submitted_url": "https://circus-avtovo.ru/shou-buryh-medvedej",
+    "fetch_url": "https://circus-avtovo.ru/shou-buryh-medvedej",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Официальная программа есть, проверяемое расписание отдельных сеансов в открытой разметке не найдено."
+  },
+  {
+    "slug": "ice-palace",
+    "name": "Ледовый дворец",
+    "submitted_url": "https://newarena.spb.ru/afisha/",
+    "fetch_url": "https://newarena.spb.ru/afisha/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная афиша. Дата, время и изображение привязаны к отдельной карточке сеанса."
+  },
+  {
+    "slug": "vc-zenit",
+    "name": "Волейбольный клуб «Зенит»",
+    "submitted_url": "https://vczenit.ru/calendar/",
+    "fetch_url": "https://vczenit.ru/club-news/02-11-2026-bilety-na-domashnie-matchi-dekabrya-uzhe-v-prodazhe/",
+    "reviewed_fetch_reason": "Открытый анонс клуба подтверждает даты и время двух домашних матчей. Смена месяца в календаре использует закрытый для роботов путь.",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Проверенный декабрьский анонс домашних матчей основной команды."
+  },
+  {
+    "slug": "pushkin-run",
+    "name": "PushkinRun",
+    "submitted_url": "https://pushkin-run.ru/",
+    "fetch_url": "https://pushkin-run.ru/pushkin-spb-2027",
+    "reviewed_fetch_reason": "Официальная страница забега на том же сайте доступна в рамках лимита сборщика.",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Подключена официальная страница Петербургского марафона. Основная страница превышает лимит размера ответа."
+  },
+  {
+    "slug": "nev-libraries",
+    "name": "Библиотеки Невского района",
+    "submitted_url": "https://nevcbs.spb.ru/afisha/",
+    "fetch_url": "https://nevcbs.spb.ru/afisha/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Нужна проверка кодировки ответа сайта."
+  },
+  {
+    "slug": "bdt",
+    "name": "БДТ им. Г. А. Товстоногова",
+    "submitted_url": "https://bdt.spb.ru/afisha/",
+    "fetch_url": "https://bdt.spb.ru/afisha/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "lensovet",
+    "name": "Театр им. Ленсовета",
+    "submitted_url": "https://lensov-theatre.spb.ru/afisha/",
+    "fetch_url": "https://lensov-theatre.spb.ru/afisha/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "akimov",
+    "name": "Театр Комедии им. Н. П. Акимова",
+    "submitted_url": "https://akimovkomedia.ru/schedule/",
+    "fetch_url": "https://akimovkomedia.ru/schedule/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "mdt",
+    "name": "МДТ — Театр Европы",
+    "submitted_url": "https://mdt-dodin.ru/plays/afisha/",
+    "fetch_url": "https://mdt-dodin.ru/plays/afisha/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "komissarzhevskaya",
+    "name": "Театр им. В. Ф. Комиссаржевской",
+    "submitted_url": "https://www.teatrvfk.ru/afisha/",
+    "fetch_url": "https://www.teatrvfk.ru/afisha/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "vasilievsky",
+    "name": "Театр на Васильевском",
+    "submitted_url": "https://teatrvo.ru/affiche/",
+    "fetch_url": "https://teatrvo.ru/affiche/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "baltic-house",
+    "name": "Балтийский дом",
+    "submitted_url": "https://www.baltic-house.ru/afisha/",
+    "fetch_url": "https://www.baltic-house.ru/afisha/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "pkteatr",
+    "name": "Театр на Садовой",
+    "submitted_url": "https://pkteatr.ru/schedule",
+    "fetch_url": "https://pkteatr.ru/schedule",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "mtfontanka",
+    "name": "Молодёжный театр на Фонтанке",
+    "submitted_url": "https://mtfontanka.ru/afisha",
+    "fetch_url": "https://mtfontanka.ru/afisha",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "tyuz",
+    "name": "ТЮЗ им. А. А. Брянцева",
+    "submitted_url": "https://tyuz-spb.ru/tickets.html",
+    "fetch_url": "https://tyuz-spb.ru/tickets.html",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "kozlov",
+    "name": "Театр «Мастерская»",
+    "submitted_url": "https://www.vteatrekozlov.net/repertuar",
+    "fetch_url": "https://www.vteatrekozlov.net/",
+    "reviewed_fetch_reason": "Официальная главная страница содержит датированные анонсы спектаклей, в разделе репертуара перечислены постановки.",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "osobnjak",
+    "name": "Театр «Особняк»",
+    "submitted_url": "https://osobnjak.ru/afisha",
+    "fetch_url": "https://osobnjak.ru/afisha",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "nebdt",
+    "name": "Небольшой драматический театр",
+    "submitted_url": "https://nebdt.ru/afisha/",
+    "fetch_url": "https://nebdt.ru/afisha/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "teatrzcr",
+    "name": "За Чёрной речкой",
+    "submitted_url": "https://teatrzcr.ru/site/afisha",
+    "fetch_url": "https://teatrzcr.ru/site/afisha",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "mironov",
+    "name": "Театр им. Андрея Миронова",
+    "submitted_url": "https://www.mironov-theatre.ru/#afisha",
+    "fetch_url": "https://www.mironov-theatre.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "muzcomedy",
+    "name": "Театр музыкальной комедии",
+    "submitted_url": "https://muzcomedy.ru/playbill/playbill/",
+    "fetch_url": "https://muzcomedy.ru/playbill/playbill/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "mariinsky",
+    "name": "Мариинский театр",
+    "submitted_url": "https://site.mariinsky.ru/playbill/playbill/",
+    "fetch_url": "https://site.mariinsky.ru/playbill/playbill/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "mikhailovsky",
+    "name": "Михайловский театр",
+    "submitted_url": "https://mikhailovsky.ru/afisha/performances/",
+    "fetch_url": "https://mikhailovsky.ru/afisha/performances/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "spbopera",
+    "name": "Санктъ-Петербургъ Опера",
+    "submitted_url": "https://www.spbopera.ru/afisha/",
+    "fetch_url": "https://www.spbopera.ru/afisha/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "zazerkal",
+    "name": "Зазеркалье",
+    "submitted_url": "https://zazerkal.spb.ru/events?page=1",
+    "fetch_url": "https://zazerkal.spb.ru/events?page=1",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "buff",
+    "name": "Театр «Буфф»",
+    "submitted_url": "https://buffspb.ru/afisha/",
+    "fetch_url": "https://buffspb.ru/afisha/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "puppets",
+    "name": "Большой театр кукол",
+    "submitted_url": "https://puppets.ru/tickets_bileter",
+    "fetch_url": "https://puppets.ru/tickets_bileter",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "kukfo",
+    "name": "Кукфо",
+    "submitted_url": "https://kukfo.ru/afisha",
+    "fetch_url": "https://kukfo.ru/afisha",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "upsala",
+    "name": "Упсала-Цирк",
+    "submitted_url": "https://upsalacircus.ru/spektakli/afisha/",
+    "fetch_url": "https://upsalacircus.ru/spektakli/afisha/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "zal3",
+    "name": "Зал № 3",
+    "submitted_url": "https://zal3.ru/#afisha",
+    "fetch_url": "https://zal3.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "leningradcenter",
+    "name": "Ленинград Центр",
+    "submitted_url": "https://leningradcenter.ru/afisha",
+    "fetch_url": "https://leningradcenter.ru/afisha",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "aurora",
+    "name": "Aurora",
+    "submitted_url": "https://aurora.fm/",
+    "fetch_url": "https://aurora.fm/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "artista",
+    "name": "Artista Studio",
+    "submitted_url": "https://artistastudio.ru/allmk",
+    "fetch_url": "https://artistastudio.ru/allmk",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "uhh",
+    "name": "Ух! Керамика",
+    "submitted_url": "https://uhh-ceramics.com/raspisanie",
+    "fetch_url": "https://uhh-ceramics.com/raspisanie",
+    "kind": "primary_candidate",
+    "scope": "excluded",
+    "access_status": "pending",
+    "notes": "Студия находится в Екатеринбурге, ул. Циолковского, 27. Первоисточник: https://uhh-ceramics.com/contacts."
+  },
+  {
+    "slug": "mzstudio",
+    "name": "Студия печатной графики Марии Зайцевой",
+    "submitted_url": "https://mzstudio.ru/",
+    "fetch_url": "https://mzstudio.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "kolokol",
+    "name": "Колокол на Рубинштейна",
+    "submitted_url": "https://spb.kolokol.school/schedule",
+    "fetch_url": "https://spb.kolokol.school/schedule",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "biskuit",
+    "name": "Бисквит",
+    "submitted_url": "https://biskuit.ru/workshops",
+    "fetch_url": "https://biskuit.ru/workshops",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "lastochkino",
+    "name": "Ласточкино гнездо",
+    "submitted_url": "https://lastochkinoceramics.ru/",
+    "fetch_url": "https://lastochkinoceramics.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "lavka-vitrazhista",
+    "name": "Лавка Витражиста",
+    "submitted_url": "https://lavka-vitrazhista.ru/",
+    "fetch_url": "https://lavka-vitrazhista.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Кандидат на подключение. Требуется проверка расписания и правил сбора."
+  },
+  {
+    "slug": "rubankov",
+    "name": "Столярная школа Rubankov",
+    "submitted_url": "https://rubankov.ru/workshop/stolyarnaya-shkola-sankt-peterburg/raspisanie-master-klassov-sankt-peterburg/",
+    "fetch_url": "https://rubankov.ru/workshop/stolyarnaya-shkola-sankt-peterburg/raspisanie-master-klassov-sankt-peterburg/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Открытый петербургский календарь разовых мастер-классов."
+  },
+  {
+    "slug": "spbcult",
+    "name": "Культура Петербурга",
+    "submitted_url": "https://www.spbcult.ru/events/kalendar-sobytiy/",
+    "fetch_url": "https://spbcult.ru/events/kalendar-sobytiy/",
+    "reviewed_fetch_reason": "Тот же официальный календарь без www доступен сборщику.",
+    "kind": "secondary",
+    "scope": "spb_candidate",
+    "access_status": "pending",
+    "notes": "Городской календарь для обнаружения анонсов и сверки с организаторами."
+  },
+  {
+    "slug": "city-new-year",
+    "name": "Администрация Санкт-Петербурга — новогодняя программа",
+    "submitted_url": "https://www.gov.spb.ru/press/governor/309702/",
+    "fetch_url": "https://www.gov.spb.ru/press/governor/",
+    "reviewed_fetch_reason": "Текущий раздел администрации для поиска новых программ взамен архивной страницы.",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Архивная программа. Для нового сезона требуется опубликованный анонс администрации."
+  },
+  {
+    "slug": "visit-petersburg",
+    "name": "Visit Petersburg",
+    "submitted_url": "https://visit-petersburg.ru/event/",
+    "fetch_url": "https://visit-petersburg.ru/event/",
+    "kind": "secondary",
+    "scope": "mixed",
+    "access_status": "readable",
+    "notes": "Сводная туристическая афиша. Собранные наблюдения предназначены для поиска первоисточников."
+  },
+  {
+    "slug": "parkdubki",
+    "name": "Парк культуры и отдыха «Дубки»",
+    "submitted_url": "https://parkdubki.ru/events",
+    "fetch_url": "https://parkdubki.ru/events",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная страница парка в Сестрорецке загружает события с api.parkdubki.ru, на котором robots.txt возвращает 404. Требуется отдельная проверка правил для API."
+  },
+  {
+    "slug": "peterhof",
+    "name": "ГМЗ «Петергоф»",
+    "submitted_url": "https://peterhofmuseum.ru/events",
+    "fetch_url": "https://peterhofmuseum.ru/events",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "unavailable",
+    "notes": "Официальный календарь музея-заповедника. Календарь и RSS возвращают HTTP 415 сборщику."
+  },
+  {
+    "slug": "dobro-events",
+    "name": "Добро.рф",
+    "submitted_url": "https://dobro.ru/search?t=e",
+    "fetch_url": "https://dobro.ru/search?t=e",
+    "kind": "secondary",
+    "scope": "mixed",
+    "access_status": "pending",
+    "notes": "Поиск волонтёрских мероприятий. Страница запрещена robots.txt для сборщика."
+  },
+  {
+    "slug": "roerich-sitar",
+    "name": "Музей-институт семьи Рерихов",
+    "submitted_url": "https://roerich.spb.ru/event/xix_mezhdunarodnyy_festival_sitar_v_peterburge_2026",
+    "fetch_url": "https://roerich.spb.ru/event/xix_mezhdunarodnyy_festival_sitar_v_peterburge_2026",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная карточка фестиваля «Ситар в Петербурге» 2026 года. Проверенный Crawl-delay — 70 секунд."
+  },
+  {
+    "slug": "vnvnc",
+    "name": "VNVNC Concert Hall",
+    "submitted_url": "https://vnvnc.ru/events",
+    "fetch_url": "https://vnvnc.ru/events",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная афиша клубных событий 18+ в Санкт-Петербурге."
+  },
+  {
+    "slug": "culinaryon",
+    "name": "CulinaryOn",
+    "submitted_url": "https://culinaryon.spb.ru/calendar/",
+    "fetch_url": "https://culinaryon.spb.ru/calendar/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Календарь открытых кулинарных мастер-классов и гастроужинов в Санкт-Петербурге."
+  },
+  {
+    "slug": "igra-stolov",
+    "name": "Игра Столов",
+    "submitted_url": "https://igra-stolov.ru/kulinarnyemasterklassy",
+    "fetch_url": "https://igra-stolov.ru/kulinarnyemasterklassy",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальное расписание сборных кулинарных занятий в Санкт-Петербурге."
+  },
+  {
+    "slug": "istorii-za-stolom",
+    "name": "Истории за столом",
+    "submitted_url": "https://izastolom.ru/",
+    "fetch_url": "https://izastolom.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная программа исторических ужинов организатора из Санкт-Петербурга."
+  },
+  {
+    "slug": "cookforia",
+    "name": "Cookforia",
+    "submitted_url": "https://cookforia.ru/events/",
+    "fetch_url": "https://cookforia.ru/events/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная афиша открытых кулинарных мероприятий студии в Санкт-Петербурге."
+  },
+  {
+    "slug": "noisy-river",
+    "name": "Noisy River",
+    "submitted_url": "https://noisyriver.ru/",
+    "fetch_url": "https://noisyriver.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальный календарь живой музыки с бронированием столика в петербургском ресторане."
+  },
+  {
+    "slug": "eliseev",
+    "name": "Ресторан Купцов Елисеевых",
+    "submitted_url": "https://eliseevyhrest.ru/",
+    "fetch_url": "https://eliseevyhrest.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Датированные гастрономические события с сайта ресторана на Невском проспекте."
+  },
+  {
+    "slug": "borsch",
+    "name": "Кулинарная студия БОРЩ",
+    "submitted_url": "https://borsch-studio.ru/sitemap-store.xml",
+    "fetch_url": "https://borsch-studio.ru/sitemap-store.xml",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Публичная карта каталога студии; сбор только датированных карточек открытой записи, не более 10 страниц."
+  },
+  {
+    "slug": "chefs-eatertainment",
+    "name": "CHEFS Eatertainment",
+    "submitted_url": "https://chefs-eatertainment.ru/kulinarnye-master-klassy",
+    "fetch_url": "https://chefs-eatertainment.ru/kulinarnye-master-klassy",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Открытые разовые мастер-классы студии; дата, время и наличие мест сверяются по отдельной колонке расписания."
+  },
+  {
+    "slug": "wine-dine",
+    "name": "Wine & Dine",
+    "submitted_url": "https://wineanddine.group/events",
+    "fetch_url": "https://wineanddine.group/events",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальные открытые винные дегустации и гастроужины; архив, скрытые карточки, лекции и музыкальный блок исключены."
+  },
+  {
+    "slug": "la-vue",
+    "name": "La Vue",
+    "submitted_url": "https://la-vue.ru/afisha-events",
+    "fetch_url": "https://la-vue.ru/afisha-events",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Подтверждённая праздничная программа с меню от шефа и живой музыкой. Две даты указаны отдельно."
+  },
+  {
+    "slug": "maison-rouge",
+    "name": "Maison Rouge",
+    "submitted_url": "https://maison-rouge.ru/",
+    "fetch_url": "https://maison-rouge.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Публичная афиша петербургского ресторана; гастрономические программы с датой и временем сверяются с карточкой бронирования."
+  },
+  {
+    "slug": "bali-new-year",
+    "name": "Бали",
+    "submitted_url": "https://newyear.balispb.ru/",
+    "fetch_url": "https://newyear.balispb.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная страница одного новогоднего ужина. Ежедневная проверка действует для этого адреса."
+  },
+  {
+    "slug": "claret",
+    "name": "Café Claret",
+    "submitted_url": "https://claretcafe.ru/new-year-2027",
+    "fetch_url": "https://claretcafe.ru/new-year-2027",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная страница одного новогоднего ужина. Ежедневная проверка действует для этого адреса."
+  },
+  {
+    "slug": "bayazet",
+    "name": "Баязет",
+    "submitted_url": "https://bayazet.spb.ru/novogodnyaya_noch/",
+    "fetch_url": "https://bayazet.spb.ru/novogodnyaya_noch/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная страница одного новогоднего ужина. Ежедневная проверка действует для этого адреса."
+  },
+  {
+    "slug": "admhotel",
+    "name": "С крупинкой соли",
+    "submitted_url": "https://admhotel.ru/offers/novogodnyaya-noch/",
+    "fetch_url": "https://admhotel.ru/offers/novogodnyaya-noch/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная страница одного новогоднего ужина. Ежедневная проверка действует для этого адреса."
+  },
+  {
+    "slug": "domina-new-year",
+    "name": "Domina St. Petersburg",
+    "submitted_url": "https://spb.dominarussia.com/?page_id=3262",
+    "fetch_url": "https://spb.dominarussia.com/?page_id=3262",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная страница одного новогоднего ужина. Ежедневная проверка действует для этого адреса."
+  },
+  {
+    "slug": "palkin",
+    "name": "Палкинъ",
+    "submitted_url": "https://www.palkin.ru/news-palkin",
+    "fetch_url": "https://www.palkin.ru/sitemap-feed-539534659091.xml",
+    "reviewed_fetch_reason": "Официальная карта той же ленты перечисляет отдельные месячные выпуски.",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Месячные выпуски официальной афиши обнаруживаются по опубликованной карте ленты."
+  },
+  {
+    "slug": "aiki",
+    "name": "АЙКИ терраса",
+    "submitted_url": "https://aikiterrasa.ru/",
+    "fetch_url": "https://aikiterrasa.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная афиша. Сеансы с часами сверяются по тексту и datetime; robots.txt отсутствует (HTTP 404)."
+  },
+  {
+    "slug": "dacha-shalyapina",
+    "name": "Дача Шаляпина",
+    "submitted_url": "https://dachashalyapina.ru/afisha-dlya-vzroslih/",
+    "fetch_url": "https://dachashalyapina.ru/afisha-dlya-vzroslih/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная афиша театра-ресторана. Сеанс связывается с заголовком дня внутри одной секции."
+  },
+  {
+    "slug": "metropole-events",
+    "name": "Метрополь",
+    "submitted_url": "https://www.metropole-spb.ru/",
+    "fetch_url": "https://www.metropole-spb.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная афиша ресторана с датированными событиями."
+  },
+  {
+    "slug": "jurgens",
+    "name": "Особняк Юргенса",
+    "submitted_url": "https://jurgens-spb.ru/events/",
+    "fetch_url": "https://jurgens-spb.ru/events/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная афиша ресторана с датированными событиями."
+  },
+  {
+    "slug": "katyusha",
+    "name": "Катюша",
+    "submitted_url": "https://ginza.ru/spb/restaurant/katyusha",
+    "fetch_url": "https://ginza.ru/spb/restaurant/katyusha",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная афиша ресторана с датированными событиями."
+  },
+  {
+    "slug": "tea-studio",
+    "name": "Чайная студия на Васильевском",
+    "submitted_url": "https://chastudio.ru/teatime",
+    "fetch_url": "https://chastudio.ru/teatime",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная месячная афиша. Даты дегустаций берутся из видимого расписания и проверяются по месяцу, году и дню недели."
+  },
+  {
+    "slug": "brusnitsyn-chocolate",
+    "name": "Культурный квартал «Брусницын»",
+    "submitted_url": "https://brusnitsyn.spb.ru/chokolatefest",
+    "fetch_url": "https://brusnitsyn.spb.ru/chokolatefest",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная страница отдельного гастрономического фестиваля."
+  },
+  {
+    "slug": "shuvaloff-new-year",
+    "name": "Ресторан ACADEMIA Шувалова",
+    "submitted_url": "https://shuvaloff.academia-rest.ru/new-year-2027",
+    "fetch_url": "https://shuvaloff.academia-rest.ru/new-year-2027",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная страница праздничного ужина и бронирования в ресторане. Ежедневная проверка действует для этого адреса."
+  },
+  {
+    "slug": "lpm-business",
+    "name": "Технопарк Ленполиграфмаш",
+    "submitted_url": "https://lpmtech.ru/",
+    "fetch_url": "https://lpmtech.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная афиша. Собираются деловые события для стартапов, без дублирования проверенного питчинга Точки кипения."
+  },
+  {
+    "slug": "infostart-events",
+    "name": "Инфостарт",
+    "submitted_url": "https://infostart.ru/event/about/",
+    "fetch_url": "https://infostart.ru/event/about/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальный календарь. Пункт 5.2.12 пользовательского соглашения запрещает автоматизированный сбор без специального разрешения. Оставить выключенным."
+  },
+  {
+    "slug": "business-proryv",
+    "name": "Бизнес Прорыв",
+    "submitted_url": "https://sreda.biz-day.ru/",
+    "fetch_url": "https://sreda.biz-day.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная страница открытой встречи предпринимателей в Петербурге."
+  },
+  {
+    "slug": "dp-pr",
+    "name": "Деловой Петербург",
+    "submitted_url": "https://pr.dp.ru/",
+    "fetch_url": "https://pr.dp.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная страница конференции Пиар-ЁлкА."
+  },
+  {
+    "slug": "travel-hub",
+    "name": "Петербургский международный туристский форум",
+    "submitted_url": "https://spbth.ru/",
+    "fetch_url": "https://spbth.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная афиша деловой программы туристского форума."
+  },
+  {
+    "slug": "b2b-community",
+    "name": "B2B Community",
+    "submitted_url": "https://b2b-community.ru/konfa",
+    "fetch_url": "https://b2b-community.ru/konfa",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная страница открытой конференции в Санкт-Петербурге."
+  },
+  {
+    "slug": "raketa-networking",
+    "name": "Бизнес-клуб «Ракета»",
+    "submitted_url": "https://networking-raketa.ru/",
+    "fetch_url": "https://networking-raketa.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная страница делового нетворкинга в Санкт-Петербурге."
+  },
+  {
+    "slug": "theatre-library",
+    "name": "Санкт-Петербургская государственная театральная библиотека",
+    "submitted_url": "https://sptl.spb.ru/afisha",
+    "fetch_url": "https://sptl.spb.ru/afisha",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная афиша. Условия входа проверяются для каждого события отдельно."
+  },
+  {
+    "slug": "myasnikov-mansion",
+    "name": "Особняк Мясникова",
+    "submitted_url": "https://osobnyak-myasnikova.ru/afisha/",
+    "fetch_url": "https://osobnyak-myasnikova.ru/afisha/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная афиша. Адаптер выбирает балетные показы."
+  },
+  {
+    "slug": "lets-dance",
+    "name": "Let’s Dance",
+    "submitted_url": "https://letsdancestudios.ru/",
+    "fetch_url": "https://letsdancestudios.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Датированные открытые события из раздела танцевальной студии."
+  },
+  {
+    "slug": "summertime-swing",
+    "name": "Summertime Swing",
+    "submitted_url": "https://summertimeswing.com/parties",
+    "fetch_url": "https://summertimeswing.com/parties",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная афиша клуба джазовых танцев. Сбор только из раздела будущих мероприятий."
+  },
+  {
+    "slug": "eifman-academy",
+    "name": "Театр Академии танца Бориса Эйфмана",
+    "submitted_url": "https://theatre.eifmanacademy.ru/",
+    "fetch_url": "https://theatre.eifmanacademy.ru/",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная афиша театра Академии."
+  },
+  {
+    "slug": "eifman-ballet",
+    "name": "Театр балета Бориса Эйфмана",
+    "submitted_url": "https://eifmanballet.com/ru/tickets",
+    "fetch_url": "https://eifmanballet.com/ru/tickets",
+    "kind": "primary_candidate",
+    "scope": "mixed",
+    "access_status": "readable",
+    "notes": "Официальная афиша труппы с гастролями. Адаптер принимает только карточки с явно указанным Санкт-Петербургом."
+  },
+  {
+    "slug": "jacobson-ballet",
+    "name": "Театр балета имени Леонида Якобсона",
+    "submitted_url": "https://www.yacobsonballet.ru/afisha",
+    "fetch_url": "https://www.yacobsonballet.ru/afisha",
+    "kind": "primary_candidate",
+    "scope": "mixed",
+    "access_status": "readable",
+    "notes": "Официальная афиша труппы. В сбор входят только подтверждённые петербургские сцены."
+  },
+  {
+    "slug": "a2",
+    "name": "A2",
+    "submitted_url": "https://a2.fm/arhiv-meropriyatiy?page=58",
+    "fetch_url": "https://a2.fm/arhiv-meropriyatiy",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Official Saint Petersburg concert calendar.",
+    "reviewed_fetch_reason": "The archive root links to the latest page automatically."
+  },
+  {
+    "slug": "petroconcert",
+    "name": "Петербург-концерт",
+    "submitted_url": "https://petroconcert.spb.ru/afisha",
+    "fetch_url": "https://petroconcert.spb.ru/afisha",
+    "kind": "primary_candidate",
+    "scope": "spb_candidate",
+    "access_status": "readable",
+    "notes": "Официальная афиша концертов и спектаклей организации."
+  }
+]

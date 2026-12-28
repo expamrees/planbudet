@@ -1,0 +1,40 @@
+@import "tailwindcss";
+:root { color-scheme: light; --page-bg: #fff; --page-ink: #242424; --page-muted: #5c5c5c; }
+@font-face { font-family: Nunito; src: url('/fonts/nunito-variable.ttf') format('truetype'); font-weight: 200 1000; font-style: normal; font-display: swap; }
+body { margin: 0; background: var(--page-bg); color: var(--page-ink); font-family: Nunito, 'Trebuchet MS', Arial, sans-serif; }
+a:focus-visible { outline: 3px solid var(--page-ink); outline-offset: 5px; }
+.seo-afisha { max-width: 1050px; margin: 0 auto; padding: 18px clamp(16px, 4vw, 40px) 48px; }
+.seo-afisha-nav { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: center; border-bottom: 1px solid #d9cfc3; }
+.seo-afisha-nav a { padding: 12px 0; }
+.seo-afisha-nav a:first-child { font-weight: 900; }
+.seo-afisha header { margin: 28px 0 18px; }
+.seo-afisha h1 { font-size: clamp(28px, 5vw, 50px); font-weight: 900; line-height: 1.08; }
+.seo-afisha h2 { font-size: 18px; line-height: 1.25; font-weight: 800; }
+.seo-afisha p { margin: 8px 0; }
+.seo-afisha a { text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.seo-afisha-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+.seo-afisha-links a { display: inline-block; padding: 9px 13px; border: 1px solid #d9cfc3; border-radius: 10px; }
+.seo-afisha-events { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 10px; margin: 18px 0 26px; }
+.seo-afisha-events li { border: 1px solid #d9cfc3; border-radius: 12px; padding: 14px; }
+.seo-afisha-events p { font-size: 14px; }
+
+.age-gate {
+  width: min(30rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  margin: auto;
+  overflow: auto;
+  padding: clamp(1.25rem, 5vw, 2rem);
+  border: 1px solid #dedbd6;
+  border-radius: 1rem;
+  background: #fff;
+  color: #191919;
+}
+
+.age-gate::backdrop { background: rgb(20 18 17 / 68%); }
+.age-gate h2 { margin: 0; font-size: clamp(1.35rem, 5vw, 1.75rem); font-weight: 750; line-height: 1.15; }
+.age-gate p { margin: .75rem 0 1.25rem; color: #504942; }
+.age-gate form { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10.5rem), 1fr)); gap: .5rem; }
+.age-gate button { min-height: 44px; padding: .55rem .75rem; border: 1px solid #191919; border-radius: .55rem; font-weight: 650; cursor: pointer; }
+.age-gate button:last-child { background: #191919; color: #fff; }
+.age-gate button:focus-visible { outline: 2px solid #b9492b; outline-offset: 3px; }
+.age-gate button:disabled { opacity: .65; cursor: wait; }

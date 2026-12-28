@@ -1,0 +1,32 @@
+{
+  "sea": {
+    "url": "https://rusmuseum.ru/upload/iblock/e43/5vac9le43ypa8ceyf1k8wgl9aaxn53ap.webp",
+    "source": "https://rusmuseum.ru/exhibitions/",
+    "credit": "Русский музей",
+    "method": "Image link labelled Айвазовский in official exhibition list"
+  },
+  "forest": {
+    "url": "https://rusmuseum.ru/upload/iblock/5e6/y1rj6zhfvjswu5udyzbd0vg9dq1rtz4a.webp",
+    "source": "https://rusmuseum.ru/exhibitions/",
+    "credit": "Русский музей",
+    "method": "Image link labelled Иван Шишкин. Русский лес in official exhibition list"
+  },
+  "cinema": {
+    "url": "https://static.tildacdn.com/tila6239-6439-4237-b534-393565333331/a6af7b00c6d72c71398e.png",
+    "source": "https://third.place/",
+    "credit": "Третье место",
+    "method": "background-image on article containing exact Twinby title in saved official HTML"
+  },
+  "music": {
+    "url": "https://static.tildacdn.com/tild3164-6261-4863-b137-653832303532/maxresdefault-2.jpg",
+    "source": "https://levashovsky.ru/afisha",
+    "credit": "Левашовский хлебозавод",
+    "method": "data-original of img inside popup #popup:shostakovich in saved official HTML"
+  },
+  "photo": {
+    "url": null,
+    "source": "https://rosphoto.org/events/tumannye-kartiny-transvaalya/",
+    "credit": "РОСФОТО",
+    "method": "Image confirmed, but available resource is 848px; preview <=800px required by source policy, so not embedded yet"
+  }
+}

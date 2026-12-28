@@ -1,0 +1,11 @@
+# Use together with compose.yaml and compose.cloud.yaml after DNS is configured.
+services:
+  frontend:
+    build:
+      args:
+        SITE_PUBLIC_URL: https://spb.planbudet.ru/
+    environment:
+      SITE_PUBLIC_URL: https://spb.planbudet.ru/
+  caddy:
+    volumes:
+      - ./deploy/Caddyfile.cities:/etc/caddy/Caddyfile:ro

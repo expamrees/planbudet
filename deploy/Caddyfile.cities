@@ -1,0 +1,32 @@
+planbudet.ru {
+    encode zstd gzip
+    handle / {
+        rewrite * /goroda
+        reverse_proxy frontend:3000
+    }
+    handle /sitemap.xml {
+        rewrite * /goroda/sitemap.xml
+        reverse_proxy frontend:3000
+    }
+    handle /robots.txt {
+        rewrite * /goroda/robots.txt
+        reverse_proxy frontend:3000
+    }
+    @assets path /_next/* /art/* /fonts/* /icon.svg
+    handle @assets {
+        reverse_proxy frontend:3000
+    }
+    @legacy path /afisha /afisha/* /ploshchadki /ploshchadki/* /editor /editor/* /api/*
+    handle @legacy {
+        redir https://spb.planbudet.ru{uri} 301
+    }
+    handle {
+        respond 404
+    }
+}
+
+spb.planbudet.ru {
+    encode zstd gzip
+    redir /goroda https://planbudet.ru/ 301
+    reverse_proxy frontend:3000
+}
