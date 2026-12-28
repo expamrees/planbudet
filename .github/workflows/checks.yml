@@ -13,11 +13,8 @@ jobs:
         working-directory: apps/backend
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: pip install -r requirements.txt
-      - run: python -m pytest -q
+      - run: docker build --tag planbudet-backend-ci .
+      - run: docker run --rm --shm-size=256m planbudet-backend-ci python -m pytest -q
   frontend:
     runs-on: ubuntu-latest
     defaults:
